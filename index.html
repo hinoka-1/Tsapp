@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>スマホ使用時間チェッカー</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      text-align: center;
+      background: #f0f4f8;
+      padding: 40px;
+    }
+
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      width: 320px;
+      margin: auto;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    input, button {
+      padding: 10px;
+      margin: 10px;
+      font-size: 16px;
+    }
+
+    #message {
+      font-weight: bold;
+      margin-top: 10px;
+      font-size: 18px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+  </style>
+</head>
+<body>
+
+<div class="box">
+  <h1>スマホ使用時間</h1>
+  <p id="date"></p>
+
+  <p>今日の使用時間（時間）</p>
+  <input type="number" id="timeInput" step="0.1">
+  <br>
+  <button onclick="saveTime()">記録</button>
+  <button onclick="resetData()">履歴リセット</button>
+
+  <p id="message"></p>
+  <p id="average"></p>
+
+  <h3>最近の記録</h3>
+  <ul id="history"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
